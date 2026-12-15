@@ -4,6 +4,10 @@
 
 Open the same story in two languages and read them together: the original on one side, the translation on the other. Lost your place? One tap brings the other book to the same scene.
 
+![Newton's Principia in English and Latin, side by side in DualReader](images/dual-pane.gif)
+
+*Newton's Laws of Motion in English and in the original Latin, side by side. Give one book the whole screen with a tap.*
+
 ---
 
 ## 🧠 Real AI. Running on your phone.
@@ -18,6 +22,10 @@ DualReader reads aloud with **open-source neural voices** that run **entirely on
 - 🗣️ **Plus every voice your device already has**, in any language it speaks, with nothing to download.
 - 🌐 **On-device translation.** Tap a sentence and translate it right there, with Apple's offline translation.
 
+![Reading aloud with the spoken sentence highlighted](images/tts.gif)
+
+*Tap a word, choose "TTS from here", and follow along as each sentence is highlighted.*
+
 ---
 
 ## ✨ What you can do
@@ -31,7 +39,17 @@ DualReader reads aloud with **open-source neural voices** that run **entirely on
 - 🎨 **Read your way:** continuous scrolling or one chapter at a time, four themes, OpenDyslexic among the fonts, and any text size.
 - 📌 **Remembers where you left every book.**
 
+![RSVP speed reading, one word at a time, with the word marked in the book](images/rsvp.gif)
+
+*RSVP: one word at a time, with your place marked in the book beside it.*
+
+![Changing text size, theme and font](images/appearance.gif)
+
+*Text size, four themes and three fonts, applied the moment you tap.*
+
 Opens EPUB files without DRM. Free. No ads. No tracking.
+
+<sub>Animations show *Newton's Principia* (English translation by Andrew Motte, and the Latin original), public-domain books from [Project Gutenberg](https://www.gutenberg.org/).</sub>
 
 ---
 
