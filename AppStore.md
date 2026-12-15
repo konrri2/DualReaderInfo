@@ -7,7 +7,7 @@ Everything App Store Connect asks for, ready to paste. This file is excluded fro
 | Field | Value |
 |---|---|
 | Name (max 30) | DualReader |
-| Subtitle (max 30) | Two languages, side by side |
+| Subtitle (max 30) | Bilingual reader + offline AI |
 | Bundle ID | `pl.edu.leszczynski.dualReader.DualReader` |
 | SKU | `dualreader-ios` |
 | Primary language | English (U.S.) |
@@ -30,15 +30,23 @@ Everything App Store Connect asks for, ready to paste. This file is excluded fro
 
 ## Promotional text (max 170)
 
-Read a translation with the original beside it. Find your place in either book with one tap, listen with on-device voices, or speed-read one word at a time.
+Free AI voices that run on your iPhone: download once, keep forever. No account, no subscription, works offline. Read a book in two languages, side by side.
 
 ## Description (max 4000)
 
-DualReader puts the same book in two languages next to each other, so you can read a translation with the original beside it and find your place in either one.
+Read a book in two languages side by side, and listen to it with AI voices that run entirely on your iPhone or iPad. Free, with no account and no subscription.
 
+FREE AI ON YOUR DEVICE
+• Natural-sounding neural voices (the open-source Kokoro and PocketTTS models) run on your iPhone or iPad, not in the cloud.
+• Download a voice once and it is yours. No account, no sign-in, no subscription, no monthly fee.
+• Works offline: on a plane, in the mountains or underground, reading aloud and translation keep working.
+• Your books never leave your device. Nothing is uploaded or analysed anywhere else.
+• English, Spanish, French, German, Italian, Portuguese, Mandarin and Japanese, plus every voice your device already has, in any language it speaks.
+• The sentence being read is highlighted, reading carries on with the screen locked, and you can play and pause from the Lock Screen.
+
+TWO LANGUAGES, SIDE BY SIDE
 • Two books side by side, or one above the other on iPhone. Drag the divider to give one book the whole screen.
 • Find your place in the other book: one tap brings the second book to the same scene, even when the two editions split their chapters differently.
-• Read aloud with the voices on your device, in any language they speak, or download a natural-sounding model voice (Kokoro or PocketTTS) that runs entirely on your iPhone or iPad. The sentence being read is highlighted, and reading carries on with the screen locked. Play and pause from the Lock Screen.
 • RSVP speed reading: one word at a time, from 30 to 600 words a minute, with the word marked in the book beside it.
 • Tap any word to read aloud or start RSVP from there, bookmark it, translate the passage, or find it in the other book.
 • Translate passages on your device with Apple's offline translation.
@@ -50,15 +58,15 @@ DualReader puts the same book in two languages next to each other, so you can re
 
 Opens EPUB files without DRM.
 
-No account. No ads. No tracking.
+Free. No account. No subscription. No ads. No tracking.
 
 ## Keywords (max 100, comma-separated, no spaces)
 
 ```
-bilingual,parallel,translation,epub,ebook,language,learning,rsvp,speed,text to speech,tts,dyslexia
+bilingual,parallel,translation,epub,ebook,language,learning,ai,voice,offline,tts,rsvp,speed,dyslexia
 ```
 
-(98 characters. Don't repeat words from the name or subtitle; Apple already indexes those.)
+(100 characters. "ai", "voice" and "offline" replace "text to speech", which "tts" and "voice" cover. Don't repeat words from the name or subtitle; Apple already indexes those.)
 
 ## What's New (version 1.0)
 
@@ -73,9 +81,9 @@ Use public-domain books (e.g. an English and a Polish edition of the same public
 | iPhone 6.9" | 1320 × 2868 | Required for iPhone |
 | iPad 13" | 2064 × 2752 | Required, the app supports iPad |
 
-Suggested shots (3–10 per device):
-1. Two books stacked (iPhone) / side by side (iPad).
-2. Voice reading with its sentence highlighted.
+Suggested shots (3–10 per device). The first two show in search results, so they carry the two main points; put a short caption on each:
+1. Two books stacked (iPhone) / side by side (iPad). Caption: "Two languages, side by side".
+2. AI voice reading with its sentence highlighted. Caption: "Free AI voices on your device. No account, no subscription".
 3. RSVP with the word marked in the book.
 4. The tap action bar on a word.
 5. Search results across both books.
