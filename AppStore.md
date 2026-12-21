@@ -141,5 +141,5 @@ Consider attaching a sample EPUB pair as an App Review attachment.
 - [ ] Add `ITSAppUsesNonExemptEncryption` = `NO` (see above).
 - [x] App icon: `dualreader-icon.png` is 1024×1024 with no alpha channel.
 - [ ] Test on the oldest supported iOS (app target is 18.3; the project-level default is 26.4).
-- [ ] Make screenshots for iPhone 6.9" and iPad 13".
+- [x] Make screenshots for iPhone 6.9" and iPad 13". In `screenshots/iphone` (9, 1320 × 2868) and `screenshots/ipad` (4 landscape 2752 × 2064, 1 portrait 2064 × 2752). Upload the captioned files; the `*-raw.png` files are the plain simulator captures. `screenshots/tools/` holds the Swift scripts that add the caption (`frame.swift`) and build the two-phone landscape image (`compose.swift`).
 - [ ] Archive in Xcode → upload → TestFlight check on a real device → submit for review.

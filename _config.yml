@@ -12,3 +12,4 @@ plugins:
 # Notes for App Store Connect, not part of the public site
 exclude:
 - AppStore.md
+- screenshots
