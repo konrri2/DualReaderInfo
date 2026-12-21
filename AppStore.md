@@ -8,7 +8,7 @@ Everything App Store Connect asks for, ready to paste. This file is excluded fro
 |---|---|
 | Name (max 30) | Polyleaf |
 | Subtitle (max 30) | Dual Reader · Local AI Voices |
-| Bundle ID | `pl.edu.leszczynski.dualReader.DualReader` |
+| Bundle ID | `pl.edu.leszczynski.polyleaf` |
 | SKU | `dualreader-ios` |
 | Primary language | English (U.S.) |
 | Primary category | Books |
