@@ -89,7 +89,7 @@ Use public-domain books (e.g. an English and a Polish edition of the same public
 
 | Display | Size (portrait) | Needed because |
 |---|---|---|
-| iPhone 6.9" | 1320 × 2868 | Required for iPhone |
+| iPhone 6.3" ("iPhone with Dynamic Island (medium display)") | 1206 × 2622 | Required for iPhone: the slot App Store Connect asks for now (it also takes 1179 × 2556) |
 | iPad 13" | 2064 × 2752 | Required, the app supports iPad |
 
 Suggested shots (3–10 per device). The first two show in search results, so they carry the two main points; put a short caption on each:
@@ -141,5 +141,5 @@ Consider attaching a sample EPUB pair as an App Review attachment.
 - [ ] Add `ITSAppUsesNonExemptEncryption` = `NO` (see above).
 - [x] App icon: `dualreader-icon.png` is 1024×1024 with no alpha channel.
 - [ ] Test on the oldest supported iOS (app target is 18.3; the project-level default is 26.4).
-- [x] Make screenshots for iPhone 6.9" and iPad 13". In `screenshots/iphone` (9, 1320 × 2868) and `screenshots/ipad` (4 landscape 2752 × 2064, 1 portrait 2064 × 2752). Upload the captioned files; the `*-raw.png` files are the plain simulator captures. `screenshots/tools/` holds the Swift scripts that add the caption (`frame.swift`) and build the two-phone landscape image (`compose.swift`).
+- [x] Make screenshots for iPhone 6.3" and iPad 13". In `screenshots/iphone` (35 to choose from, 1206 × 2622; upload at most 10) and `screenshots/ipad` (24 to choose from, mostly landscape 2752 × 2064, some portrait 2064 × 2752; `tools/render-ipad.sh` rebuilds them, with the iPad layouts in `tools/ipad.swift`). Upload the captioned files; the `*-raw.png` files are the plain simulator captures. `screenshots/tools/` holds the Swift scripts that add the caption (`frame.swift`), build the two-phone landscape image (`compose.swift`) and the comparison and menu images 10–35 (`compare.swift`: `split` cuts one phone diagonally between two themes, `pair` shows two tilted portrait phones, `stagger` two tilted landscape phones, `mixed` a portrait phone with a landscape one). `tools/render-iphone.sh` rebuilds every iPhone image from the raw captures.
 - [ ] Archive in Xcode → upload → TestFlight check on a real device → submit for review.

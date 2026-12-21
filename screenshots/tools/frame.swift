@@ -1,14 +1,16 @@
-// Usage: swift frame.swift <input.png> <output.png> <caption>
+// Usage: swift frame.swift <input.png> <output.png> <caption> [width height]
 // Draws the screenshot scaled down, with rounded corners, under a caption,
-// on a solid background, at the input's exact pixel size.
+// on a solid background, at the input's pixel size or at width × height
+// (e.g. 1206 2622 for the iPhone 6.3" slot in App Store Connect).
 import AppKit
 
 let args = CommandLine.arguments
-guard args.count == 4, let src = NSImage(contentsOfFile: args[1]),
+guard args.count == 4 || args.count == 6, let src = NSImage(contentsOfFile: args[1]),
       let rep = src.representations.first else {
     fatalError("usage: frame in.png out.png caption")
 }
-let W = CGFloat(rep.pixelsWide), H = CGFloat(rep.pixelsHigh)
+let W = args.count == 6 ? CGFloat(Double(args[4])!) : CGFloat(rep.pixelsWide)
+let H = args.count == 6 ? CGFloat(Double(args[5])!) : CGFloat(rep.pixelsHigh)
 let caption = args[3]
 let landscape = W > H
 
@@ -17,6 +19,7 @@ let out = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: Int(W), pixelsHigh
                            colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)!
 NSGraphicsContext.saveGraphicsState()
 NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: out)
+NSGraphicsContext.current!.imageInterpolation = .high
 
 // Background: deep green, the colour of a leaf.
 NSColor(srgbRed: 0.12, green: 0.30, blue: 0.22, alpha: 1).setFill()
