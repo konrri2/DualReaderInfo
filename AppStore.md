@@ -30,33 +30,44 @@ Everything App Store Connect asks for, ready to paste. This file is excluded fro
 
 ## Promotional text (max 170)
 
-Free AI voices that run on your iPhone: download once, keep forever. No account, no subscription, works offline. Read a book in two languages, side by side.
+Two books open at once, read aloud by AI voices that run on your iPhone or iPad. Download a voice once and keep it: no account, no subscription, works offline.
 
 ## Description (max 4000)
 
-Read a book in two languages side by side, and listen to it with AI voices that run entirely on your iPhone or iPad. Free, with no account and no subscription.
+Polyleaf is a book reader that opens two books at once and reads them aloud with AI voices that run entirely on your iPhone or iPad. Read the original and its translation side by side, listen along, or speed-read one word at a time. Free, with no account and no subscription.
 
-FREE AI ON YOUR DEVICE
-• Natural-sounding neural voices (the open-source Kokoro and PocketTTS models) run on your iPhone or iPad, not in the cloud.
-• Download a voice once and it is yours. No account, no sign-in, no subscription, no monthly fee.
-• Works offline: on a plane, in the mountains or underground, reading aloud and translation keep working.
-• Your books never leave your device. Nothing is uploaded or analysed anywhere else.
-• English, Spanish, French, German, Italian, Portuguese, Mandarin and Japanese, plus every voice your device already has, in any language it speaks.
-• The sentence being read is highlighted, reading carries on with the screen locked, and you can play and pause from the Lock Screen.
-
-TWO LANGUAGES, SIDE BY SIDE
-• Two books side by side, or one above the other on iPhone. Drag the divider to give one book the whole screen.
+TWO BOOKS, SIDE BY SIDE
+• Open two books together: side by side, or one above the other on iPhone. Drag the divider to give either book more room, or the whole screen.
+• Read a translation with the original beside it, or compare two editions of the same story.
 • Find your place in the other book: one tap brings the second book to the same scene, even when the two editions split their chapters differently.
-• RSVP speed reading: one word at a time, from 30 to 600 words a minute, with the word marked in the book beside it.
-• Tap any word to read aloud or start RSVP from there, bookmark it, translate the passage, or find it in the other book.
-• Translate passages on your device with Apple's offline translation.
-• Search both books at once, ignoring accents. Or jump to any percentage of a book.
-• Bookmarks that mark their words in the page.
-• Continuous scrolling or one chapter at a time. Four reading themes (white, black, sand, navy), fonts including OpenDyslexic, and any text size.
-• Remembers where you left every book.
+• Search both books at once, ignoring accents, or jump to any point in a book.
+• Polyleaf remembers where you left every book.
+
+LOCAL AI VOICES
+• Natural-sounding neural voices from the open-source Kokoro and PocketTTS models run on your device, not in the cloud.
+• Download a voice once and keep it. No sign-in, no monthly fee.
+• Works offline: on a plane, in the mountains or underground.
+• Your books never leave your device. Nothing is uploaded or analysed anywhere else.
+• English, Spanish, French, German, Italian, Portuguese, Mandarin and Japanese, plus every voice already on your device, in any language it speaks.
+• Follow along as each sentence is highlighted. Keep listening with the screen locked, and play or pause from the Lock Screen.
+
+RSVP SPEED READING
+• One word at a time, from 30 to 600 words a minute.
+• The current word stays marked in the book beside it, so you never lose your place.
+
+TAP ANY WORD
+• Start reading aloud or speed reading from that word.
+• Bookmark it. Bookmarks mark their words in the page.
+• Translate the passage with Apple's on-device translation.
+• Find the same moment in the other book.
+
+READ YOUR WAY
+• Continuous scrolling or one chapter at a time.
+• Four themes: white, black, sand and navy.
+• Three fonts, including OpenDyslexic, at any text size.
 • Made for iPhone and iPad, in either orientation.
 
-Opens EPUB files without DRM.
+Polyleaf opens EPUB files without DRM. Books locked to another store's app can't be opened.
 
 Free. No account. No subscription. No ads. No tracking.
 
