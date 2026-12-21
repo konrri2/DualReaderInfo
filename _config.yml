@@ -1,8 +1,8 @@
 # Site settings
-title: DualReader
+title: Polyleaf
 author:
   name: Konrad Leszczyński
-description: "DualReader support page"
+description: "Polyleaf support page"
 
 # Build settings
 remote_theme: pages-themes/merlot@v0.2.0

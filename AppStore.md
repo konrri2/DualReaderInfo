@@ -1,4 +1,4 @@
-# DualReader – App Store Connect fields
+# Polyleaf – App Store Connect fields
 
 Everything App Store Connect asks for, ready to paste. This file is excluded from the GitHub Pages site (`_config.yml`).
 
@@ -6,8 +6,8 @@ Everything App Store Connect asks for, ready to paste. This file is excluded fro
 
 | Field | Value |
 |---|---|
-| Name (max 30) | DualReader |
-| Subtitle (max 30) | Bilingual reader + offline AI |
+| Name (max 30) | Polyleaf |
+| Subtitle (max 30) | Dual Reader · Local AI Voices |
 | Bundle ID | `pl.edu.leszczynski.dualReader.DualReader` |
 | SKU | `dualreader-ios` |
 | Primary language | English (U.S.) |
@@ -63,10 +63,10 @@ Free. No account. No subscription. No ads. No tracking.
 ## Keywords (max 100, comma-separated, no spaces)
 
 ```
-bilingual,parallel,translation,epub,ebook,language,learning,ai,voice,offline,tts,rsvp,speed,dyslexia
+bilingual,parallel,translation,epub,ebook,language,learning,private,offline,tts,rsvp,speed,dyslexia
 ```
 
-(100 characters. "ai", "voice" and "offline" replace "text to speech", which "tts" and "voice" cover. Don't repeat words from the name or subtitle; Apple already indexes those.)
+(99 characters. "dual", "reader", "local", "ai" and "voices" are in the subtitle, so they are left out here; "tts" covers text to speech. Don't repeat words from the name or subtitle; Apple already indexes those.)
 
 ## What's New (version 1.0)
 
@@ -119,7 +119,7 @@ The app uses only HTTPS through Apple's networking (model downloads), which is e
 - Contact: first name, last name, phone, email (fill in App Store Connect; not published)
 - Notes for the reviewer:
 
-> DualReader opens EPUB files without DRM. To test, open two EPUB files with "Choose EPUB File…" in each pane (any public-domain EPUB from Project Gutenberg works, e.g. the same title in two languages). Read aloud: tap the speaker, choose "System" voice (no download). Kokoro/PocketTTS voices download several hundred MB from huggingface.co on first use. Background audio mode is used only to keep reading aloud with the screen locked.
+> Polyleaf opens EPUB files without DRM. To test, open two EPUB files with "Choose EPUB File…" in each pane (any public-domain EPUB from Project Gutenberg works, e.g. the same title in two languages). Read aloud: tap the speaker, choose "System" voice (no download). Kokoro/PocketTTS voices download several hundred MB from huggingface.co on first use. Background audio mode is used only to keep reading aloud with the screen locked.
 
 Consider attaching a sample EPUB pair as an App Review attachment.
 

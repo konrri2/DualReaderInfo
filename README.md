@@ -1,10 +1,10 @@
-# DualReader
+# Polyleaf
 
 ### Read a book in two languages, side by side. With AI that lives on your device.
 
 Open the same story in two languages and read them together: the original on one side, the translation on the other. Lost your place? One tap brings the other book to the same scene.
 
-![Newton's Principia in English and Latin, side by side in DualReader](images/dual-pane.gif)
+![Newton's Principia in English and Latin, side by side in Polyleaf](images/dual-pane.gif)
 
 *Newton's Laws of Motion in English and in the original Latin, side by side. Give one book the whole screen with a tap.*
 
@@ -12,7 +12,7 @@ Open the same story in two languages and read them together: the original on one
 
 ## 🧠 Real AI. Running on your phone.
 
-DualReader reads aloud with **open-source neural voices** that run **entirely on your iPhone or iPad**. No cloud, no servers, no waiting for a reply from someone else's computer.
+Polyleaf reads aloud with **open-source neural voices** that run **entirely on your iPhone or iPad**. No cloud, no servers, no waiting for a reply from someone else's computer.
 
 - ⬇️ **Download once, keep forever.** Pick a voice and a language, and the model is downloaded **one time**. After that it is yours.
 - ✈️ **Works offline.** On a plane, in the mountains, underground: your voices and translations keep working with no internet at all.

@@ -1,6 +1,6 @@
 ##### Read a book in two languages, side by side
 
-DualReader puts the same book in two languages next to each other, so you can read a translation with the original beside it and find your place in either one.
+Polyleaf puts the same book in two languages next to each other, so you can read a translation with the original beside it and find your place in either one.
 
 - **Two books side by side**, or one above the other on iPhone. Drag the divider to give one book the whole screen.
 - **Find your place in the other book.** One tap brings the second book to the same scene, even when the two editions split their chapters differently.
