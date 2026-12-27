@@ -49,7 +49,7 @@ $bin/compare 21-landscape-dark.png $W $H stagger "Dark themes for night reading"
 $bin/compose 22-landscape-day-night.png $W $H "Day or night, sideways" \
   L-scrolled-white-raw.png "White" L-scrolled-navy-raw.png "Navy"
 $bin/compare 23-landscape-actions.png $W $H stagger "Tap any word" \
-  L-actions-white-raw.png "Listen, translate, bookmark" L-scrolled-white-raw.png "Or just keep reading"
+  L-actions-white-raw.png "Listen, translate, bookmark" 23-scrolled-raw.png "Or just keep reading"
 $bin/compose 24-landscape-sand-navy.png $W $H "Two books, one screen" \
   L-bars-sand-raw.png "Sand" L-bars-navy-raw.png "Navy"
 
@@ -74,4 +74,7 @@ $bin/compose 34-landscape-menus.png $W $H "Menus work sideways too" \
   L-menu-library-raw.png "A book for each side" L-menu-appearance-raw.png "Fonts and themes"
 $bin/compare 35-mixed-voices.png $W $H mixed "Choose a voice, then listen" \
   M-voices-raw.png "Voices" L-tts-raw.png "Reading aloud"
+
+# The menu of a tapped word, after its last row has brought the books level.
+$bin/frame 36-sync-actions-raw.png     36-sync-actions.png     "Sync between panes with quick actions" $W $H
 rm -rf $bin
